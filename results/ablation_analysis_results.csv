@@ -1,0 +1,61 @@
+Dataset,Model,Experiment,Active Signals,Test Observations,Events,Warnings,TP,FP,TN,FN,Accuracy,Precision,Recall,F1,False Alarm Rate
+LAMDA,Random Forest,All 4 Signals,"Confidence, Entropy, Feature Drift, Prediction Shift",23,5,22,4,18,0,1,0.17391304347826086,0.18181818181818182,0.8,0.2962962962962963,1.0
+LAMDA,Random Forest,Without Confidence,"Entropy, Feature Drift, Prediction Shift",23,5,22,4,18,0,1,0.17391304347826086,0.18181818181818182,0.8,0.2962962962962963,1.0
+LAMDA,Random Forest,Without Entropy,"Confidence, Feature Drift, Prediction Shift",23,5,21,4,17,1,1,0.21739130434782608,0.19047619047619047,0.8,0.3076923076923077,0.9444444444444444
+LAMDA,Random Forest,Without Feature Drift,"Confidence, Entropy, Prediction Shift",23,5,18,4,14,4,1,0.34782608695652173,0.2222222222222222,0.8,0.3478260869565218,0.7777777777777778
+LAMDA,Random Forest,Without Prediction Shift,"Confidence, Entropy, Feature Drift",23,5,19,4,15,3,1,0.30434782608695654,0.21052631578947367,0.8,0.3333333333333333,0.8333333333333334
+LAMDA,Logistic Regression,All 4 Signals,"Confidence, Entropy, Feature Drift, Prediction Shift",23,7,16,5,11,5,2,0.43478260869565216,0.3125,0.7142857142857143,0.43478260869565216,0.6875
+LAMDA,Logistic Regression,Without Confidence,"Entropy, Feature Drift, Prediction Shift",23,7,15,5,10,6,2,0.4782608695652174,0.3333333333333333,0.7142857142857143,0.4545454545454545,0.625
+LAMDA,Logistic Regression,Without Entropy,"Confidence, Feature Drift, Prediction Shift",23,7,16,5,11,5,2,0.43478260869565216,0.3125,0.7142857142857143,0.43478260869565216,0.6875
+LAMDA,Logistic Regression,Without Feature Drift,"Confidence, Entropy, Prediction Shift",23,7,3,1,2,14,6,0.6521739130434783,0.3333333333333333,0.14285714285714285,0.2,0.125
+LAMDA,Logistic Regression,Without Prediction Shift,"Confidence, Entropy, Feature Drift",23,7,4,1,3,13,6,0.6086956521739131,0.25,0.14285714285714285,0.18181818181818182,0.1875
+LAMDA,XGBoost,All 4 Signals,"Confidence, Entropy, Feature Drift, Prediction Shift",23,7,23,7,16,0,0,0.30434782608695654,0.30434782608695654,1.0,0.4666666666666667,1.0
+LAMDA,XGBoost,Without Confidence,"Entropy, Feature Drift, Prediction Shift",23,7,23,7,16,0,0,0.30434782608695654,0.30434782608695654,1.0,0.4666666666666667,1.0
+LAMDA,XGBoost,Without Entropy,"Confidence, Feature Drift, Prediction Shift",23,7,23,7,16,0,0,0.30434782608695654,0.30434782608695654,1.0,0.4666666666666667,1.0
+LAMDA,XGBoost,Without Feature Drift,"Confidence, Entropy, Prediction Shift",23,7,23,7,16,0,0,0.30434782608695654,0.30434782608695654,1.0,0.4666666666666667,1.0
+LAMDA,XGBoost,Without Prediction Shift,"Confidence, Entropy, Feature Drift",23,7,23,7,16,0,0,0.30434782608695654,0.30434782608695654,1.0,0.4666666666666667,1.0
+LAMDA,LightGBM,All 4 Signals,"Confidence, Entropy, Feature Drift, Prediction Shift",23,10,23,10,13,0,0,0.43478260869565216,0.43478260869565216,1.0,0.6060606060606061,1.0
+LAMDA,LightGBM,Without Confidence,"Entropy, Feature Drift, Prediction Shift",23,10,23,10,13,0,0,0.43478260869565216,0.43478260869565216,1.0,0.6060606060606061,1.0
+LAMDA,LightGBM,Without Entropy,"Confidence, Feature Drift, Prediction Shift",23,10,23,10,13,0,0,0.43478260869565216,0.43478260869565216,1.0,0.6060606060606061,1.0
+LAMDA,LightGBM,Without Feature Drift,"Confidence, Entropy, Prediction Shift",23,10,23,10,13,0,0,0.43478260869565216,0.43478260869565216,1.0,0.6060606060606061,1.0
+LAMDA,LightGBM,Without Prediction Shift,"Confidence, Entropy, Feature Drift",23,10,23,10,13,0,0,0.43478260869565216,0.43478260869565216,1.0,0.6060606060606061,1.0
+BODMAS,Random Forest,All 4 Signals,"Confidence, Entropy, Feature Drift, Prediction Shift",8,0,0,0,0,8,0,1.0,0.0,0.0,0.0,0.0
+BODMAS,Random Forest,Without Confidence,"Entropy, Feature Drift, Prediction Shift",8,0,0,0,0,8,0,1.0,0.0,0.0,0.0,0.0
+BODMAS,Random Forest,Without Entropy,"Confidence, Feature Drift, Prediction Shift",8,0,0,0,0,8,0,1.0,0.0,0.0,0.0,0.0
+BODMAS,Random Forest,Without Feature Drift,"Confidence, Entropy, Prediction Shift",8,0,0,0,0,8,0,1.0,0.0,0.0,0.0,0.0
+BODMAS,Random Forest,Without Prediction Shift,"Confidence, Entropy, Feature Drift",8,0,0,0,0,8,0,1.0,0.0,0.0,0.0,0.0
+BODMAS,Logistic Regression,All 4 Signals,"Confidence, Entropy, Feature Drift, Prediction Shift",8,0,0,0,0,8,0,1.0,0.0,0.0,0.0,0.0
+BODMAS,Logistic Regression,Without Confidence,"Entropy, Feature Drift, Prediction Shift",8,0,0,0,0,8,0,1.0,0.0,0.0,0.0,0.0
+BODMAS,Logistic Regression,Without Entropy,"Confidence, Feature Drift, Prediction Shift",8,0,0,0,0,8,0,1.0,0.0,0.0,0.0,0.0
+BODMAS,Logistic Regression,Without Feature Drift,"Confidence, Entropy, Prediction Shift",8,0,0,0,0,8,0,1.0,0.0,0.0,0.0,0.0
+BODMAS,Logistic Regression,Without Prediction Shift,"Confidence, Entropy, Feature Drift",8,0,0,0,0,8,0,1.0,0.0,0.0,0.0,0.0
+BODMAS,XGBoost,All 4 Signals,"Confidence, Entropy, Feature Drift, Prediction Shift",8,0,0,0,0,8,0,1.0,0.0,0.0,0.0,0.0
+BODMAS,XGBoost,Without Confidence,"Entropy, Feature Drift, Prediction Shift",8,0,0,0,0,8,0,1.0,0.0,0.0,0.0,0.0
+BODMAS,XGBoost,Without Entropy,"Confidence, Feature Drift, Prediction Shift",8,0,0,0,0,8,0,1.0,0.0,0.0,0.0,0.0
+BODMAS,XGBoost,Without Feature Drift,"Confidence, Entropy, Prediction Shift",8,0,0,0,0,8,0,1.0,0.0,0.0,0.0,0.0
+BODMAS,XGBoost,Without Prediction Shift,"Confidence, Entropy, Feature Drift",8,0,0,0,0,8,0,1.0,0.0,0.0,0.0,0.0
+BODMAS,LightGBM,All 4 Signals,"Confidence, Entropy, Feature Drift, Prediction Shift",8,0,0,0,0,8,0,1.0,0.0,0.0,0.0,0.0
+BODMAS,LightGBM,Without Confidence,"Entropy, Feature Drift, Prediction Shift",8,0,0,0,0,8,0,1.0,0.0,0.0,0.0,0.0
+BODMAS,LightGBM,Without Entropy,"Confidence, Feature Drift, Prediction Shift",8,0,0,0,0,8,0,1.0,0.0,0.0,0.0,0.0
+BODMAS,LightGBM,Without Feature Drift,"Confidence, Entropy, Prediction Shift",8,0,0,0,0,8,0,1.0,0.0,0.0,0.0,0.0
+BODMAS,LightGBM,Without Prediction Shift,"Confidence, Entropy, Feature Drift",8,0,0,0,0,8,0,1.0,0.0,0.0,0.0,0.0
+EMBER,Random Forest,All 4 Signals,"Confidence, Entropy, Feature Drift, Prediction Shift",5,0,0,0,0,5,0,1.0,0.0,0.0,0.0,0.0
+EMBER,Random Forest,Without Confidence,"Entropy, Feature Drift, Prediction Shift",5,0,0,0,0,5,0,1.0,0.0,0.0,0.0,0.0
+EMBER,Random Forest,Without Entropy,"Confidence, Feature Drift, Prediction Shift",5,0,0,0,0,5,0,1.0,0.0,0.0,0.0,0.0
+EMBER,Random Forest,Without Feature Drift,"Confidence, Entropy, Prediction Shift",5,0,0,0,0,5,0,1.0,0.0,0.0,0.0,0.0
+EMBER,Random Forest,Without Prediction Shift,"Confidence, Entropy, Feature Drift",5,0,0,0,0,5,0,1.0,0.0,0.0,0.0,0.0
+EMBER,Logistic Regression,All 4 Signals,"Confidence, Entropy, Feature Drift, Prediction Shift",5,0,0,0,0,5,0,1.0,0.0,0.0,0.0,0.0
+EMBER,Logistic Regression,Without Confidence,"Entropy, Feature Drift, Prediction Shift",5,0,0,0,0,5,0,1.0,0.0,0.0,0.0,0.0
+EMBER,Logistic Regression,Without Entropy,"Confidence, Feature Drift, Prediction Shift",5,0,0,0,0,5,0,1.0,0.0,0.0,0.0,0.0
+EMBER,Logistic Regression,Without Feature Drift,"Confidence, Entropy, Prediction Shift",5,0,0,0,0,5,0,1.0,0.0,0.0,0.0,0.0
+EMBER,Logistic Regression,Without Prediction Shift,"Confidence, Entropy, Feature Drift",5,0,0,0,0,5,0,1.0,0.0,0.0,0.0,0.0
+EMBER,XGBoost,All 4 Signals,"Confidence, Entropy, Feature Drift, Prediction Shift",5,0,0,0,0,5,0,1.0,0.0,0.0,0.0,0.0
+EMBER,XGBoost,Without Confidence,"Entropy, Feature Drift, Prediction Shift",5,0,0,0,0,5,0,1.0,0.0,0.0,0.0,0.0
+EMBER,XGBoost,Without Entropy,"Confidence, Feature Drift, Prediction Shift",5,0,0,0,0,5,0,1.0,0.0,0.0,0.0,0.0
+EMBER,XGBoost,Without Feature Drift,"Confidence, Entropy, Prediction Shift",5,0,0,0,0,5,0,1.0,0.0,0.0,0.0,0.0
+EMBER,XGBoost,Without Prediction Shift,"Confidence, Entropy, Feature Drift",5,0,0,0,0,5,0,1.0,0.0,0.0,0.0,0.0
+EMBER,LightGBM,All 4 Signals,"Confidence, Entropy, Feature Drift, Prediction Shift",5,0,0,0,0,5,0,1.0,0.0,0.0,0.0,0.0
+EMBER,LightGBM,Without Confidence,"Entropy, Feature Drift, Prediction Shift",5,0,0,0,0,5,0,1.0,0.0,0.0,0.0,0.0
+EMBER,LightGBM,Without Entropy,"Confidence, Feature Drift, Prediction Shift",5,0,0,0,0,5,0,1.0,0.0,0.0,0.0,0.0
+EMBER,LightGBM,Without Feature Drift,"Confidence, Entropy, Prediction Shift",5,0,0,0,0,5,0,1.0,0.0,0.0,0.0,0.0
+EMBER,LightGBM,Without Prediction Shift,"Confidence, Entropy, Feature Drift",5,0,0,0,0,5,0,1.0,0.0,0.0,0.0,0.0
